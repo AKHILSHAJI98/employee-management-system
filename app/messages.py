@@ -1,0 +1,7 @@
+USER_CREATED = "New Employee details Successfully Created!!"
+EMPLOYEE_NOT_FOUND = "Employee not Found"
+EMPLOYEE_UPDATED = "Employee details updated successfully"
+EMAIL_EXIST = "Email already existed!!"
+EMPLOYEE_DELETED = "Employee Successfully Deleted !!!"
+INVALID_FORMAT = "Invalid format Use json or csv"
+NO_EMPLOYEE = "Not Employees Found"
